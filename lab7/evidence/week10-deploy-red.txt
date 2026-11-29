@@ -1,0 +1,16 @@
+deploy	Wait for the rollout, and fail the job if it does not finish	﻿2026-11-29T02:55:09.4943419Z ##[group]Run kubectl -n "$NS" rollout status "deployment/$DEPLOYMENT" --timeout=120s
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4944414Z ^[[36;1mkubectl -n "$NS" rollout status "deployment/$DEPLOYMENT" --timeout=120s^[[0m
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4949062Z shell: /usr/bin/bash -e {0}
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4949507Z env:
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4949842Z   CLUSTER: acs730
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4950187Z   NS: lab7
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4950528Z   DEPLOYMENT: acs730-lab4
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4951029Z   KUBECONFIG: /home/ec2-user/.kube/lab7-deployer.conf
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.4951537Z ##[endgroup]
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.7379510Z Waiting for deployment spec update to be observed...
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.7941688Z Waiting for deployment "acs730-lab4" rollout to finish: 0 out of 2 new replicas have been updated...
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.8435714Z Waiting for deployment "acs730-lab4" rollout to finish: 0 out of 2 new replicas have been updated...
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.8883596Z Waiting for deployment "acs730-lab4" rollout to finish: 0 out of 2 new replicas have been updated...
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:55:09.9126157Z Waiting for deployment "acs730-lab4" rollout to finish: 1 out of 2 new replicas have been updated...
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:57:09.7054690Z error: timed out waiting for the condition
+deploy	Wait for the rollout, and fail the job if it does not finish	2026-11-29T02:57:09.7108259Z ##[error]Process completed with exit code 1.
