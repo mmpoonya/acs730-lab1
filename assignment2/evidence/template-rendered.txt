@@ -1,0 +1,23 @@
+[WARNING]: Collection amazon.aws does not support Ansible version 2.15.3
+[DEPRECATION WARNING]: The 'tags' host variable is deprecated. Use 'ec2_tags' 
+instead. This feature will be removed from amazon.aws in a release after 
+2026-12-01. Deprecation warnings can be disabled by setting 
+deprecation_warnings=False in ansible.cfg.
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+[WARNING]: Platform linux on host i-07a1a621d75136a8f is using the discovered
+Python interpreter at /usr/bin/python3.9, but future installation of another
+Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.15/reference_appendices/interpreter_discovery.html for more information.
+i-07a1a621d75136a8f | CHANGED | rc=0 >>
+server {
+    listen 80;
+    server_name _;
+
+    root /var/www/assignment2;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

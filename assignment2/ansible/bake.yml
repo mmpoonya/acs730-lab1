@@ -1,0 +1,7 @@
+---
+- name: Bake the web server into the AMI
+  hosts: all
+  become: true
+
+  roles:
+    - webserver
