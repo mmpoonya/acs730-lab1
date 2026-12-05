@@ -1,0 +1,49 @@
+[WARNING]: Collection amazon.aws does not support Ansible version 2.15.3
+[DEPRECATION WARNING]: The 'tags' host variable is deprecated. Use 'ec2_tags' 
+instead. This feature will be removed from amazon.aws in a release after 
+2026-12-01. Deprecation warnings can be disabled by setting 
+deprecation_warnings=False in ansible.cfg.
+
+PLAY [Configure web servers using SSM] *****************************************
+
+TASK [Wait for instance connectivity] ******************************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [Gather system facts] *****************************************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Install Nginx] ***********************************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Create website document root] ********************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Deploy website content] **************************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Deploy Nginx configuration] **********************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Validate Nginx configuration] ********************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Enable and start Nginx] **************************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+TASK [webserver : Apply pending handlers] **************************************
+
+TASK [webserver : Verify web server is responding] *****************************
+[WARNING]: Collection community.aws does not support Ansible version 2.15.3
+ok: [i-07a1a621d75136a8f]
+
+PLAY RECAP *********************************************************************
+i-07a1a621d75136a8f        : ok=9    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

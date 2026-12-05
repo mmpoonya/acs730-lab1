@@ -1,0 +1,20 @@
+---
+plugin: amazon.aws.aws_ec2
+
+regions:
+  - us-east-1
+
+filters:
+  tag:Project: assignment2
+  tag:Role: webserver
+  tag:Deployment: ansible
+  instance-state-name: running
+
+hostnames:
+  - instance-id
+
+compose:
+  ansible_host: instance_id
+
+groups:
+  webservers: "true"

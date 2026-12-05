@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ webserver_title }}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 60px;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            max-width: 750px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #1e3a8a;
+        }
+
+        .status {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ webserver_heading }}</h1>
+        <h2>{{ webserver_title }}</h2>
+        <p>{{ webserver_message }}</p>
+        <p class="status">Web server is running.</p>
+    </div>
+</body>
+</html>

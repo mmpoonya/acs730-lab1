@@ -1,0 +1,10 @@
+---
+webserver_package: nginx
+webserver_service: nginx
+
+webserver_port: 80
+webserver_document_root: /var/www/assignment2
+
+webserver_title: "ACS730 Assignment 2"
+webserver_heading: "Configuration Management Automation"
+webserver_message: "This web server is configured by Ansible."
