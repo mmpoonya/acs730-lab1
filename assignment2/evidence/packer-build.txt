@@ -1,0 +1,93 @@
+[1;32mamazon-ebs.webserver: output will be in this color.[0m
+
+[1;32m==> amazon-ebs.webserver: Prevalidating any provided VPC information[0m
+[1;32m==> amazon-ebs.webserver: Prevalidating AMI Name: assignment2-webserver-20261205-014522[0m
+[0;32m    amazon-ebs.webserver: Found Image ID: ami-03131b864b200af53[0m
+[1;32m==> amazon-ebs.webserver: Creating temporary keypair: packer_6b136cb2-28e6-2016-9840-f8c687ab762f[0m
+[1;32m==> amazon-ebs.webserver: Launching a source AWS instance...[0m
+[0;32m    amazon-ebs.webserver: Adding tag: "Project": "assignment2"[0m
+[0;32m    amazon-ebs.webserver: Adding tag: "Role": "packer-builder"[0m
+[1;32m==> amazon-ebs.webserver: changing public IP address config to true for instance on subnet "subnet-07818080da035b56f"[0m
+[0;32m    amazon-ebs.webserver: Instance ID: i-02293439d639f3ba2[0m
+[1;32m==> amazon-ebs.webserver: Waiting for instance (i-02293439d639f3ba2) to become ready...[0m
+[1;32m==> amazon-ebs.webserver: Using SSH communicator to connect: localhost[0m
+[1;32m==> amazon-ebs.webserver: Waiting for SSH to become available...[0m
+[0;32m    amazon-ebs.webserver: Starting portForwarding session "user5412339=pmahasupachai@myseneca.ca-rgf8ffhsctp72y6688vlarrd2i".[0m
+[0;32m    amazon-ebs.webserver: Starting session with SessionId: user5412339=pmahasupachai@myseneca.ca-rgf8ffhsctp72y6688vlarrd2i[0m
+[0;32m    amazon-ebs.webserver: Port 8765 opened for sessionId user5412339=pmahasupachai@myseneca.ca-rgf8ffhsctp72y6688vlarrd2i.[0m
+[0;32m    amazon-ebs.webserver: Waiting for connections...[0m
+[0;32m    amazon-ebs.webserver: Connection accepted for session [user5412339=pmahasupachai@myseneca.ca-rgf8ffhsctp72y6688vlarrd2i][0m
+[1;32m==> amazon-ebs.webserver: Connected to SSH![0m
+[1;32m==> amazon-ebs.webserver: Provisioning with Ansible...[0m
+[0;32m    amazon-ebs.webserver: Not using Proxy adapter for Ansible run:
+    amazon-ebs.webserver: 	Using ssh keys from Packer communicator...[0m
+[1;32m==> amazon-ebs.webserver: Executing Ansible: ansible-playbook -e packer_build_name="webserver" -e packer_builder_type=amazon-ebs --ssh-extra-args '-o IdentitiesOnly=yes' -e ansible_ssh_private_key_file=/tmp/ansible-key301820122 -i /tmp/packer-provisioner-ansible548780468 /home/ec2-user/acs730-lab1/assignment2/ansible/bake.yml[0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: PLAY [Bake the web server into the AMI] ****************************************[0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [Gathering Facts] *********************************************************[0m
+[0;32m    amazon-ebs.webserver: [WARNING]: Platform linux on host default is using the discovered Python[0m
+[0;32m    amazon-ebs.webserver: interpreter at /usr/bin/python3.9, but future installation of another Python[0m
+[0;32m    amazon-ebs.webserver: interpreter could change the meaning of that path. See[0m
+[0;32m    amazon-ebs.webserver: https://docs.ansible.com/ansible-[0m
+[0;32m    amazon-ebs.webserver: core/2.15/reference_appendices/interpreter_discovery.html for more information.[0m
+[0;32m    amazon-ebs.webserver: ok: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Install Nginx] ***********************************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Create website document root] ********************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Deploy website content] **************************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Deploy Nginx configuration] **********************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Validate Nginx configuration] ********************************[0m
+[0;32m    amazon-ebs.webserver: ok: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Enable and start Nginx] **************************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Apply pending handlers] **************************************[0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: RUNNING HANDLER [webserver : Restart Nginx] ************************************[0m
+[0;32m    amazon-ebs.webserver: changed: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: TASK [webserver : Verify web server is responding] *****************************[0m
+[0;32m    amazon-ebs.webserver: ok: [default][0m
+[0;32m    amazon-ebs.webserver:[0m
+[0;32m    amazon-ebs.webserver: PLAY RECAP *********************************************************************[0m
+[0;32m    amazon-ebs.webserver: default                    : ok=9    changed=6    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0[0m
+[0;32m    amazon-ebs.webserver:[0m
+[1;32m==> amazon-ebs.webserver: Stopping the source instance...[0m
+[0;32m    amazon-ebs.webserver: Stopping instance[0m
+[1;32m==> amazon-ebs.webserver: Waiting for the instance to stop...[0m
+[0;32m    amazon-ebs.webserver: Exiting session with sessionId: user5412339=pmahasupachai@myseneca.ca-rgf8ffhsctp72y6688vlarrd2i.[0m
+[1;32m==> amazon-ebs.webserver: Creating AMI assignment2-webserver-20261205-014522 from instance i-02293439d639f3ba2[0m
+[1;32m==> amazon-ebs.webserver: Attaching run tags to AMI...[0m
+[0;32m    amazon-ebs.webserver: AMI: ami-0a00ef87053fa676b[0m
+[1;32m==> amazon-ebs.webserver: Waiting for AMI to become ready...[0m
+[1;32m==> amazon-ebs.webserver: Skipping Enable AMI deprecation...[0m
+[1;32m==> amazon-ebs.webserver: Skipping Enable AMI deregistration protection...[0m
+[1;32m==> amazon-ebs.webserver: Adding tags to AMI (ami-0a00ef87053fa676b)...[0m
+[1;32m==> amazon-ebs.webserver: Tagging snapshot: snap-064de6ef07424b37e[0m
+[1;32m==> amazon-ebs.webserver: Creating AMI tags[0m
+[0;32m    amazon-ebs.webserver: Adding tag: "Name": "assignment2-golden-ami"[0m
+[0;32m    amazon-ebs.webserver: Adding tag: "Project": "assignment2"[0m
+[1;32m==> amazon-ebs.webserver: Creating snapshot tags[0m
+[0;32m    amazon-ebs.webserver: Adding tag: "Project": "assignment2"[0m
+[1;32m==> amazon-ebs.webserver: Terminating the source AWS instance...[0m
+[1;32m==> amazon-ebs.webserver: Cleaning up any extra volumes...[0m
+[1;32m==> amazon-ebs.webserver: No volumes to clean up, skipping[0m
+[1;32m==> amazon-ebs.webserver: Deleting temporary keypair...[0m
+[1;32mBuild 'amazon-ebs.webserver' finished after 6 minutes 17 seconds.[0m
+
+==> Wait completed after 6 minutes 17 seconds
+
+==> Builds finished. The artifacts of successful builds are:
+--> amazon-ebs.webserver: AMIs were created:
+us-east-1: ami-0a00ef87053fa676b
+

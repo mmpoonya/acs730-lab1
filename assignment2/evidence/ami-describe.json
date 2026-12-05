@@ -1,0 +1,58 @@
+{
+    "Images": [
+        {
+            "PlatformDetails": "Linux/UNIX",
+            "UsageOperation": "RunInstances",
+            "BlockDeviceMappings": [
+                {
+                    "Ebs": {
+                        "DeleteOnTermination": true,
+                        "Iops": 3000,
+                        "SnapshotId": "snap-064de6ef07424b37e",
+                        "VolumeSize": 8,
+                        "VolumeType": "gp3",
+                        "Throughput": 125,
+                        "Encrypted": false
+                    },
+                    "DeviceName": "/dev/xvda"
+                }
+            ],
+            "EnaSupport": true,
+            "Hypervisor": "xen",
+            "Name": "assignment2-webserver-20261205-014522",
+            "RootDeviceName": "/dev/xvda",
+            "RootDeviceType": "ebs",
+            "SriovNetSupport": "simple",
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "assignment2"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "assignment2-golden-ami"
+                },
+                {
+                    "Key": "Role",
+                    "Value": "packer-builder"
+                }
+            ],
+            "VirtualizationType": "hvm",
+            "BootMode": "uefi-preferred",
+            "ImdsSupport": "v2.0",
+            "SourceInstanceId": "i-02293439d639f3ba2",
+            "DeregistrationProtection": "disabled",
+            "SourceImageId": "ami-03131b864b200af53",
+            "SourceImageRegion": "us-east-1",
+            "FreeTierEligible": true,
+            "ImageId": "ami-0a00ef87053fa676b",
+            "ImageLocation": "232620255552/assignment2-webserver-20261205-014522",
+            "State": "available",
+            "OwnerId": "232620255552",
+            "CreationDate": "2026-12-05T01:49:38.000Z",
+            "Public": false,
+            "Architecture": "x86_64",
+            "ImageType": "machine"
+        }
+    ]
+}
