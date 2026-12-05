@@ -1,0 +1,8 @@
+Deployment method: ansible
+Start: EC2 LaunchTime
+End: First observed HTTP 200 with expected webpage content
+Polling interval: approximately 2 seconds
+Launch time: 2026-12-05T02:49:11+00:00
+Ready time (Unix): 1796439061
+HTTP status: 200
+Boot-to-ready: 110 seconds
