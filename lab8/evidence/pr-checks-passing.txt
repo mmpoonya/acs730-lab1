@@ -1,0 +1,9 @@
+image / build	pass	24s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155628946	
+report	pass	2s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155829706	
+smoke	pass	20s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155628655	
+static-checks	pass	5s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347080/job/153155531302	
+summary	pass	7s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155863100	
+terraform	pass	22s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347078/job/153155531636	
+test (3.11)	pass	11s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155531715	
+test (3.12)	pass	11s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347314/job/153155532229	
+tfsec	pass	6s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49718347076/job/153155531136	

@@ -1,0 +1,9 @@
+terraform	fail	6s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663427/job/153113524176	
+tfsec	fail	5s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663461/job/153113524174	
+image / build	pass	26s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113598592	
+report	pass	4s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113805123	
+smoke	pass	28s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113598512	
+static-checks	pass	5s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663477/job/153113523866	
+summary	pass	3s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113853593	
+test (3.11)	pass	8s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113524241	
+test (3.12)	pass	7s	https://github.com/mmpoonya/acs730-lab1/actions/runs/49705663597/job/153113523953	
